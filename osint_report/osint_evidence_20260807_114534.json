@@ -1,0 +1,428 @@
+{
+  "target": "https://www.chicken-road2.app",
+  "domain": "chicken-road2.app",
+  "generated": "2026-08-07 11:45:34 UTC",
+  "whois": {
+    "raw": "getaddrinfo(whois.nic.app): Name or service not known\n"
+  },
+  "dns": {
+    "A": [
+      "172.67.137.239",
+      "104.21.38.193"
+    ],
+    "AAAA": [
+      "2606:4700:3030::ac43:89ef",
+      "2606:4700:3034::6815:26c1"
+    ],
+    "NS": [
+      "autumn.ns.cloudflare.com.",
+      "denver.ns.cloudflare.com."
+    ],
+    "MX": [],
+    "TXT": [
+      "\"google-site-verification=0wvhA6b5wO4XvHwi25O0BDtvDU1zxYWWnF4yNXsZsFk\""
+    ],
+    "CAA": [],
+    "SOA": [
+      "autumn.ns.cloudflare.com. dns.cloudflare.com. 2410693219 10000 2400 604800 1800"
+    ],
+    "CNAME": [],
+    "_dmarc": []
+  },
+  "soa": {
+    "primary": "autumn.ns.cloudflare.com.",
+    "hostmaster": "dns.cloudflare.com.",
+    "serial": "2410693219",
+    "refresh": "10000",
+    "retry": "2400",
+    "expire": "604800",
+    "ttl": "1800"
+  },
+  "ipinfo": {
+    "172.67.137.239": {
+      "ip": "172.67.137.239",
+      "city": "San Francisco",
+      "region": "California",
+      "country": "US",
+      "loc": "37.7621,-122.3971",
+      "org": "AS13335 Cloudflare, Inc.",
+      "postal": "94107",
+      "timezone": "America/Los_Angeles",
+      "readme": "https://ipinfo.io/missingauth",
+      "anycast": true
+    },
+    "104.21.38.193": {
+      "ip": "104.21.38.193",
+      "city": "San Francisco",
+      "region": "California",
+      "country": "US",
+      "loc": "37.7621,-122.3971",
+      "org": "AS13335 Cloudflare, Inc.",
+      "postal": "94107",
+      "timezone": "America/Los_Angeles",
+      "readme": "https://ipinfo.io/missingauth",
+      "anycast": true
+    },
+    "2606:4700:3030::ac43:89ef": {
+      "ip": "2606:4700:3030::ac43:89ef",
+      "city": "San Francisco",
+      "region": "California",
+      "country": "US",
+      "loc": "37.7621,-122.3971",
+      "org": "AS13335 Cloudflare, Inc.",
+      "postal": "94107",
+      "timezone": "America/Los_Angeles",
+      "readme": "https://ipinfo.io/missingauth",
+      "anycast": true
+    },
+    "2606:4700:3034::6815:26c1": {
+      "ip": "2606:4700:3034::6815:26c1",
+      "city": "San Francisco",
+      "region": "California",
+      "country": "US",
+      "loc": "37.7621,-122.3971",
+      "org": "AS13335 Cloudflare, Inc.",
+      "postal": "94107",
+      "timezone": "America/Los_Angeles",
+      "readme": "https://ipinfo.io/missingauth",
+      "anycast": true
+    }
+  },
+  "tls_cert": {
+    "raw_pem": "-----BEGIN CERTIFICATE-----\nMIIDjTCCAzOgAwIBAgIQQuZtDyUR0OYOad/f6R5/xzAKBggqhkjOPQQDAjA7MQsw\nCQYDVQQGEwJVUzEeMBwGA1UEChMVR29vZ2xlIFRydXN0IFNlcnZpY2VzMQwwCgYD\nVQQDEwNXRTEwHhcNMjYwNzA1MDMzNzUwWhcNMjYxMDAzMDQzNzQ4WjAcMRowGAYD\nVQQDExFjaGlja2VuLXJvYWQyLmFwcDBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IA\nBEuOiqpNmMwaS24zLMZyWRjoqogx2aslcJiaugbuo0R6QRafs0MSBRbche7JjWVq\nB5I5M3rBYawiOFeVGjps1LKjggI2MIICMjAOBgNVHQ8BAf8EBAMCB4AwEwYDVR0l\nBAwwCgYIKwYBBQUHAwEwDAYDVR0TAQH/BAIwADAdBgNVHQ4EFgQUI0Ky0Er/sg6C\n0hkqn5ybhIAMW+kwHwYDVR0jBBgwFoAUkHeSNWfE/6jMqeZ72YB5e8yT+TgwNQYI\nKwYBBQUHAQEEKTAnMCUGCCsGAQUFBzAChhlodHRwOi8vaS5wa2kuZ29vZy93ZTEu\nY3J0MDEGA1UdEQQqMCiCEWNoaWNrZW4tcm9hZDIuYXBwghMqLmNoaWNrZW4tcm9h\nZDIuYXBwMBMGA1UdIAQMMAowCAYGZ4EMAQIBMDYGA1UdHwQvMC0wK6ApoCeGJWh0\ndHA6Ly9jLnBraS5nb29nL3dlMS9PbWx4WE0tUUp4VS5jcmwwggEEBgorBgEEAdZ5\nAgQCBIH1BIHyAPAAdgDXbX0Q0af1d8LH6V/XAL/5gskzWmXh0LMBcxfAyMVpdwAA\nAZ8wkYXFAAAEAwBHMEUCIQCL4Fw7oHaCZYH1NnrCTjMuAixb2SXMuSiA+dGQNP3O\nIAIgaHac6XkCfYmY0PDw0QmPr0mvIzXgmzW8w/vwIBegCHgAdgDLOPcViXyEoURf\nW8Hd+8lu8ppZzUcKaQWFsMsUwxRY5wAAAZ8wkYX7AAAEAwBHMEUCIBCBVeahOoxf\nyb7wTP03hNwXiV0I3GXjtkNDCARnXTxeAiEA8wM7vD1gZTJ9SsQ1sw/CyiDFfp4r\nMsp4njc+hAEooy0wCgYIKoZIzj0EAwIDSAAwRQIhAOfQ5N9WJ9hw4R5KQrf93i40\n4j64/UsNWvmGTIvawfYjAiA8fW8LaSXg4pd4cLYcS24K0t4k3SEP7WstYqa3rNka\n+Q==\n-----END CERTIFICATE-----\n"
+  },
+  "http": {
+    "status": 200,
+    "final_url": "https://www.chicken-road2.app/",
+    "server": "cloudflare",
+    "powered_by": "Next.js",
+    "title": "Chicken Road 2 \u25b7 Casino Game + Free Demo &amp; Bonus",
+    "body_len": 127289,
+    "cookies": []
+  },
+  "headers_present": {
+    "Strict-Transport-Security": {
+      "value": "max-age=63072000",
+      "why": "HSTS; check max-age and includeSubDomains/preload."
+    }
+  },
+  "headers_missing": [
+    {
+      "name": "Content-Security-Policy",
+      "why": "Restricts script/resource origins; primary XSS control."
+    },
+    {
+      "name": "Content-Security-Policy-Report-Only",
+      "why": "Policy reported but not enforced."
+    },
+    {
+      "name": "X-Frame-Options",
+      "why": "Clickjacking protection; without it the page can be iframed."
+    },
+    {
+      "name": "X-Content-Type-Options",
+      "why": "Prevents MIME-sniffing (nosniff)."
+    },
+    {
+      "name": "Referrer-Policy",
+      "why": "Controls referrer leakage to third parties."
+    },
+    {
+      "name": "Permissions-Policy",
+      "why": "Restricts browser features (camera, geolocation...)."
+    },
+    {
+      "name": "X-XSS-Protection",
+      "why": "Legacy XSS filter (deprecated)."
+    },
+    {
+      "name": "Cross-Origin-Opener-Policy",
+      "why": "Isolates window.opener origin."
+    },
+    {
+      "name": "Cross-Origin-Resource-Policy",
+      "why": "Restricts cross-origin reads."
+    },
+    {
+      "name": "Cross-Origin-Embedder-Policy",
+      "why": "Requires CORP for cross-origin resources."
+    }
+  ],
+  "technologies": [
+    "Cloudflare",
+    "Next.js",
+    "React",
+    "Server: cloudflare",
+    "Vercel",
+    "X-Powered-By: Next.js",
+    "webpack"
+  ],
+  "ct_subdomains": [
+    "*.chicken-road2.app",
+    "chicken-road2.app",
+    "www.chicken-road2.app"
+  ],
+  "brute_subdomains": [
+    "www.chicken-road2.app -> 172.67.137.239"
+  ],
+  "robots": {
+    "robots_status": 200,
+    "robots": "User-Agent: *\nAllow: /\nDisallow: /api/*\nDisallow: /go/*\nDisallow: /pages/condition-utilisation\n\nUser-Agent: AhrefsBot\nDisallow: *\n\nUser-Agent: SemrushBot\nDisallow: /\n\nUser-Agent: dotbot\nDisallow: *\n\nUser-Agent: Screaming Frog SEO Spider\nDisallow: *\n\nUser-Agent: ChatGPT-User\nDisallow: /\n\nSitemap: https://www.chicken-road2.app/sitemap.xml\n",
+    "sitemap_url": "https://www.chicken-road2.app/sitemap.xml",
+    "sitemap_status": 200,
+    "sitemap_urls": [
+      "https://www.chicken-road2.app"
+    ]
+  },
+  "meta": [
+    [
+      "viewport",
+      "width=device-width, initial-scale=1"
+    ],
+    [
+      "next-size-adjust",
+      ""
+    ],
+    [
+      "description",
+      "Chicken Road 2 is the new mini-game from Inout Games, with stakes as low as $0.01 and up to $10,000 to win in a fast-paced, thrilling experience ! "
+    ],
+    [
+      "robots",
+      "index, follow"
+    ],
+    [
+      "twitter:card",
+      "summary_large_image"
+    ],
+    [
+      "twitter:site",
+      "@"
+    ],
+    [
+      "twitter:title",
+      "Chicken Road 2"
+    ],
+    [
+      "twitter:description",
+      "Chicken Road 2 is the new mini-game from Inout Games, with stakes as low as $0.01 and up to $10,000 to win in a fast-paced, thrilling experience ! "
+    ],
+    [
+      "twitter:image",
+      "https://res.cloudinary.com/dzwk5oovk/image/upload/v1747416953/EMD/chicken-road2/chicken-road-2-logo_jhrju6.png"
+    ],
+    [
+      "twitter:image:alt",
+      "Chicken Road 2"
+    ],
+    [
+      "twitter:image:type",
+      "image/png"
+    ],
+    [
+      "twitter:image:width",
+      "310"
+    ],
+    [
+      "twitter:image:height",
+      "120"
+    ]
+  ],
+  "external_links": [
+    "https://cdn.jsdelivr.net/gh/lipis/flag-icons/flags/4x3/gb.svg",
+    "https://chicken-road.net/",
+    "https://res.cloudinary.com/dzwk5oovk/image/upload/v1747417176/EMD/chicken-road2/android-chrome-192x192_jkbx8h.png",
+    "https://res.cloudinary.com/dzwk5oovk/image/upload/v1747417210/EMD/chicken-road2/android-chrome-512x512_eeuxmm.png",
+    "https://res.cloudinary.com/dzwk5oovk/image/upload/v1747417268/EMD/chicken-road2/favicon_rshwoc.ico",
+    "https://res.cloudinary.com/dzwk5oovk/image/upload/v1747417269/EMD/chicken-road2/favicon-32x32_wbarl7.png",
+    "https://res.cloudinary.com/dzwk5oovk/image/upload/v1747417271/EMD/chicken-road2/apple-touch-icon_mvbbl7.png",
+    "https://twitter.com/inout_games",
+    "https://www.chicken-road2.app",
+    "https://www.chicken-road2.app/de",
+    "https://www.chicken-road2.app/es",
+    "https://www.chicken-road2.app/fr",
+    "https://www.chicken-road2.app/pl",
+    "https://www.chicken-road2.app/ro",
+    "https://www.facebook.com/InOutGames/",
+    "https://www.gambleaware.org/",
+    "https://www.gamcare.org.uk/",
+    "https://www.instagram.com/inout.games/",
+    "https://www.linkedin.com/company/inoutgames/"
+  ],
+  "scripts": [
+    "/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdzwk5oovk%2Fimage%2Fupload%2Fv1747416953%2FEMD%2Fchicken-road2%2Fchicken-road-2-logo_jhrju6.png&amp;w=384&amp;q=75",
+    "/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdzwk5oovk%2Fimage%2Fupload%2Fv1747417305%2FEMD%2Fchicken-road2%2Fchicken-road-2-banner_wxraj0.png&amp;w=256&amp;q=75",
+    "/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdzwk5oovk%2Fimage%2Fupload%2Fv1747417305%2FEMD%2Fchicken-road2%2Fchicken-road-2-banner_wxraj0.png&amp;w=3840&amp;q=75",
+    "/_next/image?url=https%3A%2F%2Fres.cloudinary.com%2Fdzwk5oovk%2Fimage%2Fupload%2Fv1747647613%2FEMD%2Fchicken-road2%2Fin-out_logo_ls5jsb.png&amp;w=128&amp;q=75",
+    "/_next/static/chunks/3794-e3edb62c2cc7f7ca.js?dpl=dpl_36amefBYNatTdoMHFYKzDkucTGWE",
+    "/_next/static/chunks/4237-37fb5bfe6f2fd332.js?dpl=dpl_36amefBYNatTdoMHFYKzDkucTGWE",
+    "/_next/static/chunks/4bd1b696-d3a0b478714afd8c.js?dpl=dpl_36amefBYNatTdoMHFYKzDkucTGWE",
+    "/_next/static/chunks/6994-9984132fb6d22f2c.js?dpl=dpl_36amefBYNatTdoMHFYKzDkucTGWE",
+    "/_next/static/chunks/8437-15d08c4510c5f9f7.js?dpl=dpl_36amefBYNatTdoMHFYKzDkucTGWE",
+    "/_next/static/chunks/8500-1881b11f3cfa4a83.js?dpl=dpl_36amefBYNatTdoMHFYKzDkucTGWE",
+    "/_next/static/chunks/app/(nolang)/page-3bab62dcdc2f6b5f.js?dpl=dpl_36amefBYNatTdoMHFYKzDkucTGWE",
+    "/_next/static/chunks/app/layout-7ab10f39b9ecd443.js?dpl=dpl_36amefBYNatTdoMHFYKzDkucTGWE",
+    "/_next/static/chunks/main-app-d4b7f8551ba95e13.js?dpl=dpl_36amefBYNatTdoMHFYKzDkucTGWE",
+    "/_next/static/chunks/polyfills-42372ed130431b0a.js?dpl=dpl_36amefBYNatTdoMHFYKzDkucTGWE",
+    "/_next/static/chunks/webpack-cbb7affadb059a56.js?dpl=dpl_36amefBYNatTdoMHFYKzDkucTGWE",
+    "/cdn-cgi/scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js",
+    "https://cdn.jsdelivr.net/gh/lipis/flag-icons/flags/4x3/gb.svg"
+  ],
+  "findings": [
+    {
+      "severity": "Low",
+      "title": "HSTS configuration gaps",
+      "detail": "HSTS present but: no includeSubDomains, not preload-ready. Value: max-age=63072000",
+      "source": "https://www.chicken-road2.app/",
+      "tool": "Header audit"
+    },
+    {
+      "severity": "Medium",
+      "title": "Missing security header: Content-Security-Policy",
+      "detail": "Restricts script/resource origins; primary XSS control.",
+      "source": "https://www.chicken-road2.app/",
+      "tool": "Header audit"
+    },
+    {
+      "severity": "Medium",
+      "title": "Missing security header: Content-Security-Policy-Report-Only",
+      "detail": "Policy reported but not enforced.",
+      "source": "https://www.chicken-road2.app/",
+      "tool": "Header audit"
+    },
+    {
+      "severity": "Medium",
+      "title": "Missing security header: X-Frame-Options",
+      "detail": "Clickjacking protection; without it the page can be iframed.",
+      "source": "https://www.chicken-road2.app/",
+      "tool": "Header audit"
+    },
+    {
+      "severity": "Medium",
+      "title": "Missing security header: X-Content-Type-Options",
+      "detail": "Prevents MIME-sniffing (nosniff).",
+      "source": "https://www.chicken-road2.app/",
+      "tool": "Header audit"
+    },
+    {
+      "severity": "Medium",
+      "title": "Missing security header: Referrer-Policy",
+      "detail": "Controls referrer leakage to third parties.",
+      "source": "https://www.chicken-road2.app/",
+      "tool": "Header audit"
+    },
+    {
+      "severity": "Low",
+      "title": "Missing security header: Permissions-Policy",
+      "detail": "Restricts browser features (camera, geolocation...).",
+      "source": "https://www.chicken-road2.app/",
+      "tool": "Header audit"
+    },
+    {
+      "severity": "Info",
+      "title": "Missing security header: X-XSS-Protection",
+      "detail": "Legacy XSS filter (deprecated).",
+      "source": "https://www.chicken-road2.app/",
+      "tool": "Header audit"
+    },
+    {
+      "severity": "Low",
+      "title": "Missing security header: Cross-Origin-Opener-Policy",
+      "detail": "Isolates window.opener origin.",
+      "source": "https://www.chicken-road2.app/",
+      "tool": "Header audit"
+    },
+    {
+      "severity": "Low",
+      "title": "Missing security header: Cross-Origin-Resource-Policy",
+      "detail": "Restricts cross-origin reads.",
+      "source": "https://www.chicken-road2.app/",
+      "tool": "Header audit"
+    },
+    {
+      "severity": "Low",
+      "title": "Missing security header: Cross-Origin-Embedder-Policy",
+      "detail": "Requires CORP for cross-origin resources.",
+      "source": "https://www.chicken-road2.app/",
+      "tool": "Header audit"
+    },
+    {
+      "severity": "Medium",
+      "title": "No MX records",
+      "detail": "No MX published for chicken-road2.app; no provable public mail service.",
+      "source": "dig @8.8.8.8 MX",
+      "tool": "dig"
+    },
+    {
+      "severity": "High",
+      "title": "No SPF record",
+      "detail": "No SPF TXT record; anyone can spoof mail from chicken-road2.app.",
+      "source": "dig @8.8.8.8 TXT",
+      "tool": "dig"
+    },
+    {
+      "severity": "High",
+      "title": "No DMARC record",
+      "detail": "_dmarc.chicken-road2.app has no TXT record; spoofed mail is not rejected.",
+      "source": "dig @8.8.8.8 _dmarc TXT",
+      "tool": "dig"
+    },
+    {
+      "severity": "Low",
+      "title": "No CAA record",
+      "detail": "Certificate Authority Authorization not published.",
+      "source": "dig @8.8.8.8 CAA",
+      "tool": "dig"
+    },
+    {
+      "severity": "Info",
+      "title": "TLS certificate observed",
+      "detail": "Subject: ? | Issuer: ? | SAN:  | Valid until ",
+      "source": "Live TLS handshake",
+      "tool": "socket/ssl"
+    },
+    {
+      "severity": "Info",
+      "title": "robots.txt discloses restricted paths",
+      "detail": "Disallowed: /api/*, /go/*, /pages/condition-utilisation, *, /, *, *, /. robots.txt is an attacker's first map of restricted areas.",
+      "source": "https://www.chicken-road2.app/robots.txt",
+      "tool": "requests"
+    },
+    {
+      "severity": "Info",
+      "title": "Subdomain names observed",
+      "detail": "*.chicken-road2.app, chicken-road2.app, www.chicken-road2.app",
+      "source": "CT logs + DNS probes",
+      "tool": "Cert Spotter / crt.sh / dig"
+    },
+    {
+      "severity": "Info",
+      "title": "Minimal subdomain footprint",
+      "detail": "Common hostnames (mail/api/admin/...) return NXDOMAIN \u2014 reduced attack surface.",
+      "source": "DNS probe sweep",
+      "tool": "dig/socket"
+    }
+  ],
+  "sources": [
+    [
+      "WHOIS",
+      "https://www.whois.com/whois/chicken-road2.app"
+    ],
+    [
+      "DNS-over-HTTPS",
+      "https://dns.google/resolve?name=chicken-road2.app"
+    ],
+    [
+      "CT logs",
+      "https://api.certspotter.com/v1/issuances?domain=chicken-road2.app&include_subdomains=true"
+    ],
+    [
+      "IP/ASN",
+      "https://ipinfo.io"
+    ],
+    [
+      "SSL Labs",
+      "https://www.ssllabs.com/ssltest/analyze.html?d=chicken-road2.app"
+    ]
+  ]
+}
